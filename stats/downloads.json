@@ -3,7 +3,7 @@
   "owner": "N6REJ",
   "repo": "mod_bearslivesearch",
   "visibility": "public",
-  "generatedAt": "2026-12-16T01:46:05.117Z",
+  "generatedAt": "2026-12-17T12:08:17.892Z",
   "stats": {
     "total": 312,
     "day": 0,
@@ -11,15 +11,15 @@
     "month": 37
   },
   "partial": {
-    "day": true,
+    "day": false,
     "week": false,
     "month": false
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 66,
+    "count": 67,
     "firstDate": "2026-10-10",
-    "lastDate": "2026-12-16",
+    "lastDate": "2026-12-17",
     "series": {
       "2026-10-10": 153,
       "2026-10-11": 154,
@@ -86,7 +86,8 @@
       "2026-12-12": 311,
       "2026-12-13": 311,
       "2026-12-14": 311,
-      "2026-12-16": 312
+      "2026-12-16": 312,
+      "2026-12-17": 312
     }
   },
   "profile": {
